@@ -1,5 +1,8 @@
 """FastAPI application entry point."""
 
+import utils.http_session
+import utils.transport
+import utils.session
 import logging
 from contextlib import asynccontextmanager
 
